@@ -12,7 +12,7 @@ To fix this, update the PHP configuration file:
 1. Open the PHP configuration file (`php.ini`).  
    The path depends on your PHP version. For example:
    ```bash
-   sudo vim /etc/php/8.4/apache2/php.ini
+   sudo nano /etc/php/8.4/apache2/php.ini
    ```
    > Replace `8.4` with your installed PHP version.
 
